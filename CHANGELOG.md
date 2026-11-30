@@ -5,6 +5,14 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.3.9
+
+- Fixed upgrades of legacy navigation databases so existing waypoints are preserved and new waypoints can be saved.
+- Fixed Calculations on the main app and processor admin when a polar is loaded. Imported polars now open automatically in the Polar widget.
+- Added text fields, sail-chart formulas, and route waypoint functions. New default fields show the recommended sail setup for the current wind and both upcoming legs, plus the distance from the active waypoint to the next stop.
+- Refined the phone map and bottom sheet, weather and routing popups, and the timeline. Route gates use their midpoint, and the weather and routing views include meteograms.
+- Added NKE Topline device and settings events to CTZ log inspection and improved NKE pilot state tracking.
+
 ## 1.3.8
 
 - Route editing: a dragged point, its legs and their distance labels follow the pointer exactly, the points being edited sit above every other map layer, and a point can be picked up as soon as the editor opens, even while the map is still loading.
