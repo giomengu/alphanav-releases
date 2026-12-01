@@ -5,6 +5,17 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.3.10
+
+- The navigation database (marks, routes, zones, boats, tracks) is upgraded safely, even from very old installs: it is checked first, copied aside, and upgraded all at once or not at all. A database that still cannot be used is left untouched and AlphaNav asks whether to start an empty one; the old file is always kept.
+- The 1.3.8 error "no such column: className", which stopped waypoints, routes and boats from loading, cannot come back: every index is rebuilt once.
+- Environments: the navigation database now belongs to an environment. Existing data becomes the environment "Cruising"; the previous database file is kept where it was as a backup.
+- Positions of passing AIS boats (not our own, not in a fleet, not followed) are kept for 48 hours, so the database no longer grows forever.
+- The desktop app's own window is always admin of the backend it runs, even if it was once registered as a guest.
+- The first device to register becomes the admin automatically. With no admin, AlphaNav opens the admin setup again (boat, colours, appearance).
+- A device that was registered but never made admin, on an install with no admin, is made admin at the next start.
+- The iPhone and iPad app keeps its pairing when the boat computer is reached at another address (a new IP, a VPN).
+
 ## 1.3.9
 
 - Fixed upgrades of legacy navigation databases so existing waypoints are preserved and new waypoints can be saved.
