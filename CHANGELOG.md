@@ -5,6 +5,30 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.0
+
+AlphaNav now starts and runs without a licence: AlphaNav Free. A licence adds the Core tier and the modules you choose.
+
+- AlphaNav Free: instruments at 5 Hz with the built-in calculations, the open maps, marks, routes and zones, AIS with collision alarms, instrument alarms, the open GRIB providers (one file on the map at a time), one active polar, simple routing (one run, time steps of an hour or more, up to three move rules), layouts and themes. Phones and tablets can always open the boat computer's AlphaNav.
+- Core tiers: Advanced (10 Hz, your own formulas, NMEA 0183 output, other devices' apps on the processor) and Pro (25 Hz, motion sensor compensation, NMEA 2000 output).
+- Modules: Navigation+ (CM93 and your own charts and map sources, Adrena and KML zones), Weather+ (the weather hub, Squid, several GRIB files at once), Routing+ (everything past simple routing), Performance+ (polar editing, sail charts, tables), Racing+ (race tracking), Data+ (logs and recordings), Integration+ (driving the boat's autopilot from AlphaNav, add-ons, automations). AlphaLink Hybrid Host adds synchronised data with the boat computer.
+- Safety is never locked: AIS collision alarms, instrument alarms, and autopilot standby always work.
+- Settings ▸ Licence shows what your licence unlocks, the machine ID, where to enter a key, a 7-day trial of everything (once per machine, only when you start it), and giving a licence back to move it to another computer.
+- A licence has two activations for a year, one per computer; giving one back frees it for another.
+- Keys from earlier versions are replaced: send us your machine ID (Settings ▸ Licence) and you receive your new key at no cost. Until then AlphaNav runs Free.
+- What a locked feature needs is shown next to it, with a link to the licence.
+- To buy, fill in the request form in Settings ▸ Licence (the Core tier, Hybrid and the modules you want): Send request opens your email with it written in, this machine's ID included, and your key comes back by email.
+
+Boats and environments: where your data lives
+
+- Your settings are now kept per machine, per boat and per environment (a race, a cruise, a delivery). An existing install moves its files into these folders once, on first start, after making a backup.
+- The start screen, under the safety notice, shows which boat and environment AlphaNav runs. You can choose another, or make a new one; AlphaNav restarts on it by itself.
+- Common holds the marks, routes and zones you want in every environment. Layouts are shared by every environment.
+- Settings ▸ Boat brings it together in cards: the boat and environment, the boat file, the display, and the boat's properties.
+- A boat travels as one file, an AlphaPerf document (.alphaperf): export it from Settings ▸ Boat and import it on another computer, with its connections, calculations, polars, sails and pilot setup (never the recordings). AlphaPerf opens the same file with the boat's polars, and AlphaNav imports AlphaPerf's own documents as a new boat.
+- The boat's display: colours, layouts, map presets and weather presets can be this device's own or the boat's, part by part. Give yours to the boat, or take the boat's. A device meeting a boat with its own display asks once which to use.
+- iPhone and iPad: swipe a recent boat computer to the right on the Connect screen to take its boat (polars, calculations, sails) for this device's own instruments; your Wi-Fi gateways stay as they are.
+
 ## 1.3.10
 
 - The navigation database (marks, routes, zones, boats, tracks) is upgraded safely, even from very old installs: it is checked first, copied aside, and upgraded all at once or not at all. A database that still cannot be used is left untouched and AlphaNav asks whether to start an empty one; the old file is always kept.
