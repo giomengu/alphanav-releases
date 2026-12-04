@@ -5,6 +5,34 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.1
+
+- One progress bar for all long work: GRIB downloads and conversions, routing runs and other jobs show in the app's progress bar, including work started on another screen. GRIB conversion now reports its percentage as it goes.
+- The top bar has a bottom-bar companion: the same items in three bottom zones, taking no room while nothing shows.
+- iPhone and iPad: downloads and routing runs keep going in the background for as long as the system allows (iOS 26 shows them in the system's progress); when that time ends they pause, never cancel. Polars and sail charts work on the device with no Core (Polar, Polar Lab and Sail Chart widgets), with the server's shipped polars copied in once. A routing's live steps no longer pile up behind a busy page: the newest step always shows.
+- Settings: the boat, pilot and maintenance sections are their own pages; Diagnostics opens by default and shows which app you run. Developer mode counts the remaining taps on the version line.
+- Developer mode: record a performance log and send it from the device, and turn blur effects off to compare frame rates.
+- Maps open north up with rotation locked (the North up button frees it), and the 3D button has three states: off (flat, tilt locked; how a map opens), free (tilt by gesture) and on (tilted).
+- The routing popup and hover labels open next to the point you click: a tall toolbar in a top corner no longer pushes them down the map or shortens them.
+- A widget opened as a full page (mostly on phones) shows the progress bar too, and the app stays responsive while a GRIB downloads: progress reaches the screens a few times a second instead of on every step, and a full page no longer blurs the live map behind it.
+- The background tasks pill stays small: a ring with how far the work has got and how many things are going on (the details on hover and in its panel).
+- The weather toolbar uses the whole line when it fits beside the other top overlays; when it does not, it wraps into the fewest rows with the same number of buttons on each.
+- Map fixes: boat vectors, rings, tracks and routing layers follow the map style and visibility more reliably.
+- Phones: better default workbench layouts.
+- Weather between forecast steps: the map can blend the two steps around the time instead of holding one until the next, on the GPU, for every weather layer (colours, contours, barbs, arrows, flow). Settings ▸ Power, per device: off, or updated every hour, 15, 5 or 1 minutes of forecast time; automatic follows graphics power (5 minutes on high, 15 on medium, off on low).
+- The point popup (long press or right click) leaves the map free: it pans and zooms under the card, which follows its point; a tap on the map closes it.
+- The timeline no longer shakes back and forth while you scrub it on a busy page: each move goes on from the time it last sent.
+- The routing popup: as wide as the other popups, opens at the tap, with a wind dial (heading, wind, the angle to port or starboard) beside the numbers; each routing card keeps its own log; the run menu is drawn above the page.
+- iPhone and iPad: keeps running in the background like a navigation app (Settings ▸ App mode, on by default); the Live Activity ends when the app closes.
+- iPhone and iPad: the start screen has the AlphaNav logo and a Widgets & Live Activity page: the Live Activity's values and style (numbers, or a wind dial beside them), logo and last-updated time, how to add widgets, alarm notifications and running in the background. The app keeps these settings for every mode; Settings ▸ App mode shows the same ones.
+- Widgets: each shows the AlphaNav logo and when its values were last updated (orange when old), both optional. Instruments can be gauges and dials as well as numbers and graphs; a new Wind widget draws the boat's heading, the wind and its angle; Route target points an arrow to the next point (off the bow when the heading is known) and shows how far off the track the boat is.
+- iPhone and iPad: going to the background no longer locks the app on its return (the boat's data waited for the paused page and ran all at once); the page's connections pause and reopen fresh.
+- The Live Activity is edited on a preview of the Lock Screen and the Dynamic Island, in the app's start screen and in Settings ▸ App mode: tap a value to change it. Units sit under the numbers so long values keep one line, and the widget gallery shows sample values. Settings ▸ App mode follows the standard settings cards, with the modes as cards to choose from.
+- iPhone: the widgets and the Live Activity keep their values in the background (This device, Boat + this device), an alarm still ringing when the app leaves is notified, the "updated" time no longer moves on without new values, the Live Activity no longer turns stale while values hold steady, the page loads again if iOS ends its process, and a token the boat no longer accepts shows the pairing notice.
+- Server: the JavaScript alarm checker is gone (the instrument core checks alarm rules); the Node field list reader is gone (the processor keeps the fields).
+- iPhone (This device): alarm rules are kept and checked on the phone itself (depth, wind, anchor watch, calculations), and ring as notifications with the screen off; the Alert Manager widget works with no boat computer.
+- iPhone: a routing run cut off by the app closing shows as interrupted instead of disappearing.
+
 ## 1.4.0
 
 AlphaNav now starts and runs without a licence: AlphaNav Free. A licence adds the Core tier and the modules you choose.
