@@ -5,6 +5,12 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.3
+
+- Fixed: 1.4.2 saved the map presets over and over (about 80 times a second) as soon as a map was open, keeping the processor and the fan busy and writing to disk constantly. Presets are now saved only when they change, and an unchanged settings file is never rewritten.
+- Raspberry Pi server package: its build no longer fails after the package is made.
+- Faster installer builds: the shipped programs share one build.
+
 ## 1.4.2
 
 - Weather sets: a set is the weather you sail and show, field by field (wind, gust, waves, current, pressure…), each field from one or more forecasts with fallback, rollover or blend, and adjustments (percent, time shift, turn, limits). A set keeps its downloads and how often to refresh them, shows each field's freshness, and exports as its structure or as a full package (.anweather). The GRIB widget has a Weather sets tab: the chosen set as a dashboard of field cards, and all sets in a list.
