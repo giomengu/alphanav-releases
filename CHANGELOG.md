@@ -5,6 +5,24 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.2
+
+- Weather sets: a set is the weather you sail and show, field by field (wind, gust, waves, current, pressure…), each field from one or more forecasts with fallback, rollover or blend, and adjustments (percent, time shift, turn, limits). A set keeps its downloads and how often to refresh them, shows each field's freshness, and exports as its structure or as a full package (.anweather). The GRIB widget has a Weather sets tab: the chosen set as a dashboard of field cards, and all sets in a list.
+- Maps: each map shows a weather set, or files chosen field by field.
+- Routing: choose a weather set, or GRIB files in a table (wind, current, and files for the move rules). Move rules can use the weather's other fields (gust, wave height and period, pressure, air temperature) at each step.
+- Routing runs in the Swift services on the desktop and the Pi for every kind (single, arrive-by, reverse, variation, ensemble, competitor, pivot, sail charts), with the same results as before. Older runs open as they were.
+- Routing: sail and motor propulsion, adaptive time steps, apparent wind on every point and in the rules, a tack hold in minutes, live boat and map time following the leading isochrone, an ETA corridor, reverse isochrones in the task queue with progress. Start from the boat: its last position is read again on every rerun.
+- The routing form: route and weather in their own sections; start from Pick, Boat or Route start, go to Pick or Route finish, with waypoints and marks in the lists; refresh the routes beside the route.
+- Isochrones are stored about 15 times smaller and draw faster.
+- Maps and charts are served by the Swift tile service on the desktop and the Pi (providers, cache, your own map sources and chart files). CM93: clearing a map's cache shows charts added since at once.
+- Alarm rules and alarm outputs (NMEA 0183 ALR, serial, GPIO, scripts, sound) run in the instrument core. The desktop app follows alarms itself for its badge and notifications, AIS collision and distress included.
+- Boats and environments: each environment has its own marks, routes and zones; Common shares them between environments; boat profiles with dimensions and sensor positions; 24 h history kept by the core.
+- Desktop: the window opens first with a status page; servers restart on their own if they stop; quit waits for them; keep running in the tray, start at login, keep awake, mute alarms; updates keep the previous version.
+- Polars: .pol tables written with decimal commas (1,31), as European spreadsheets do, now import correctly.
+- The bottom bar is either on (always shown) or off; on by default.
+- New installs: orange accent, wind shown on a new map, refreshed weather looks.
+- Phones: top bar zones and controls fit narrow screens; map files from chosen folders; Dynamic Island values chosen apart from the Live Activity.
+
 ## 1.4.1
 
 - One progress bar for all long work: GRIB downloads and conversions, routing runs and other jobs show in the app's progress bar, including work started on another screen. GRIB conversion now reports its percentage as it goes.
