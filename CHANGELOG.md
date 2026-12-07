@@ -5,6 +5,31 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.4
+
+This is a beta: it is offered only to machines on the beta channel. Much of what runs behind the screens moved to new code, so please report anything that behaves differently from 1.4.3.
+
+**Logs**
+- The Log Viewer replays a log as its own boat: the whole track is drawn grey, and the part sailed up to the replay time takes your colour and thickness.
+- Track options are the map's own: a fixed colour, or coloured by any field of the log.
+- While a log replays, the whole app shows that moment: a REPLAY pill in the top bar (with Live to come back), a frame around every widget showing the past, and instruments showing the log's values. The autopilot always stays on the live boat.
+- A map can go back in time on its own: the other boats stay live, with faded "ghosts" where they were.
+- Remove from map takes a log off the map; a log's track breaks where the logger was off instead of drawing straight lines between outings.
+
+**Maps and screens**
+- Drop-down lists no longer widen the panels around them.
+- Long, dense tracks stay visible when zoomed out.
+
+**Navigation**
+- Inshore routes are rounded and geodesic by default, and gates are crossed at their shortest point.
+- Track sessions, timers and variables.
+
+**Under the hood**
+- Sign-in and pairing, licences, AIS and its alarms, web AIS, instrument settings and outputs, autopilot settings, the NKE remote keypad, instrument discovery, the hardware monitor, logs, boat models, race tracking (YB, Adrena) and plugins (radar) now run in AlphaNav's own Swift core, the same on the desktop, the Raspberry Pi server and, later, the phone.
+
+**Beta versions**
+- Settings ▸ Updates ▸ Beta versions (in developer mode) keeps a machine on the beta channel. On a Raspberry Pi server: `sudo alphanav-server update --beta`.
+
 ## 1.4.3
 
 - Fixed: 1.4.2 saved the map presets over and over (about 80 times a second) as soon as a map was open, keeping the processor and the fan busy and writing to disk constantly. Presets are now saved only when they change, and an unchanged settings file is never rewritten.
