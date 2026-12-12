@@ -5,6 +5,39 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.5
+
+This release brings everything from the 1.4.4 beta to every machine, with the changes below. Much of what runs behind the screens moved to AlphaNav's own Swift core in 1.4.4, so please report anything that behaves differently from 1.4.3.
+
+**App modes on the computer**
+- The desktop app has the phone's modes (Settings ▸ App mode, or the app menu ▸ App Mode): This computer, Boat + this computer (the boat computer's live instruments with charts, weather, routing and marks here) and Boat screen (the boat computer's own screens). Pair with a code made on the boat in Settings ▸ Devices and roles. Hybrid is shown as coming.
+
+**Instrument outputs**
+- A new NMEA 0183 export over UDP broadcasts to the network by default (port 10110), so phones and tablets on board receive it; its address and port can be changed later, and creating one no longer hangs on "loading…".
+- The UDP export carries AIS too.
+
+**Phone and tablet**
+- The Android app draws edge to edge, and in Boat screen its App mode settings work from the boat's own page.
+
+**Marks, boats and environments**
+- Import a GPX file from the Waypoints panel (the Waypoints widget and Map items ▸ Waypoints): its waypoints and routes are added; importing the same file again adds nothing twice.
+- Waypoints made on the phone go to the boat it is connected to, with no second pairing.
+- Share boats and environments as .alphanav packages: import as a new environment or merge into one.
+- The boat's sensor offsets now correct what comes in: GPS antenna position, compass, depth, speed and wind angle.
+- A boat's .ctz logs are listed under its profile.
+- Settings ▸ Boat ▸ Performance keeps the share of its polar the boat sails at; a routing with Polar % blank uses it.
+
+**Routing**
+- The isochrones open to the whole span asked for, and go round land instead of stalling against it.
+- Routings can be renamed, exported as one .anrouting file and imported.
+- Pivot is the analysis tool: every point of every isochrone, its way back and its children; it stays on after a reload.
+- Routing debug and routing tests are back in developer mode; test results survive a reload and open for analysis.
+- Routes, GRIB files and weather sets are offered in the routing form as soon as they are saved.
+
+**Maps**
+- A zone reshaped from the map's toolbar ends the edit with its changes saved.
+- Map overlays scroll without a wide scrollbar on Windows and Linux.
+
 ## 1.4.4
 
 This is a beta: it is offered only to machines on the beta channel. Much of what runs behind the screens moved to new code, so please report anything that behaves differently from 1.4.3.
