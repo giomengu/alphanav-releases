@@ -5,6 +5,45 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.6
+
+This release replaces 1.4.5, which had several Windows problems: please update every Windows machine. It also brings a new polar view.
+
+**Windows**
+- Downloading ECMWF weather no longer fails when another program has a cached field open.
+- A GRIB folder such as C:\Charts is accepted as a full path, in the setting and its folder picker.
+- Requests carrying the numbers 0 and 1 read them as numbers again (they were taken as true and false), which broke several settings and tools. This affected Linux too.
+- Plugins are found as installed, so Radar can be rolled back.
+
+**Instruments**
+- The IMU heading reads 0° at north instead of 360°.
+
+**Desktop**
+- The first time the window is closed, AlphaNav asks what closing should do: quit (the default) or keep running in the system tray / menu bar. Change it later in Settings.
+
+**Polars**
+- The polar diagram is redrawn: a half circle with 0° up, the curves coloured by wind speed, the chosen wind speed in bold, best VMG up and down marked and in cards under the diagram, a tap or the mouse reads angle and speed, zoom and pan.
+- A General tab holds the polar shown and its settings: a Polar % to draw the polar at a share of itself (blank: the boat's own), curve colours, which wind speeds show, and what is drawn over the curves. The list of polars is under them.
+- The XY view is drawn the same way and can be edited like the polar.
+- Scatter: a polar can keep each wind speed's curve as a few points you drag anywhere, add (double-tap) and remove, the curve smooth through them. Its table follows the points and is saved with them, so routing and the instruments sail the curves you see. Expedition and FARO files keep their own points when imported and exported.
+- Saving writes the whole polar at once.
+
+**Maps and weather**
+- A deleted GRIB file leaves the map.
+- Zoom, centre on boat, fit and follow are in a second toolbar at the middle right of the map.
+- While a routing computes, its isochrones show as they grow, also for a routing made of several runs.
+
+**Phone and tablet**
+- The setup wizard shows on the first start, and the device's own location is a connection from the start.
+- Under the sheet's widgets, All widgets lists every widget the device can run, and Edit arranges them.
+- A new install's map is OpenWaters Seamap.
+
+**Help**
+- Settings ▸ Help has setup guides, workflows and a tutorial for each widget, with pictures of the real screens and buttons that open what they describe.
+
+**Widgets**
+- A widget header's buttons fold into menus when the widget is narrow, instead of wrapping onto a second line.
+
 ## 1.4.5
 
 This release brings everything from the 1.4.4 beta to every machine, with the changes below. Much of what runs behind the screens moved to AlphaNav's own Swift core in 1.4.4, so please report anything that behaves differently from 1.4.3.
