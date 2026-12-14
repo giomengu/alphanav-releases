@@ -5,6 +5,32 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.8
+
+**Routing**
+- The isochrones are drawn again while a routing computes, on every installed app: they had stopped after the first step.
+
+**Map**
+- On a phone or tablet, the popup from a long press on the map shows the forecast at that point again, instead of "No weather loaded at this point".
+- An AIS boat that sends a heading far from its course (more than 45° while it moves faster than 2 kn) is drawn along its course, so a transponder with a wrong compass no longer shows a boat sailing sideways.
+
+**Instruments**
+- When several devices on the NMEA 2000 bus send the same value, each value comes from one device, the fastest, instead of whichever sent last. A slow, wrong heading from an AIS transponder no longer flickers into the boat's heading while the course computer sends it ten times a second.
+- Settings ▸ Fields shows which bus device each value comes from, by address and name.
+- AlphaNav no longer reads its own NMEA 2000 output back as input, and does not send a value onto the bus it read it from.
+- AlphaNav asks each device on the bus for its product information, so devices are listed by name.
+
+**Boat log**
+- The boat log can record 20 and 25 times a second.
+- A recording cut short by a power loss is recovered with its real start, end and number of records.
+
+**Raspberry Pi**
+- The Pi sets its clock from the GPS after a power cut when it has no internet time (a Pi has no clock battery).
+- The system log is kept across restarts (at most 200 MB), so a problem can be looked into after a reboot.
+- The wired network is only brought up when a cable is plugged in.
+- The processor runs at a higher priority, and reports the installed version.
+- Fixed an error when a plugin's web connection closed.
+
 ## 1.4.7
 
 **Racing**
