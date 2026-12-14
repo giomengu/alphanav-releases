@@ -5,6 +5,48 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.7
+
+**Racing**
+- The race timer is redrawn: the time takes the whole widget, with Start / Sync always in sight in a bar at the top and the other keys folding into menus when the widget is small.
+- Start signals: a countdown chimes at 5, 4 and 1 minutes, 30 s, 10 s and the start, chosen in the timer's settings. They ring on the boat computer, so every screen and the phone hear them even with the timer closed, and the boat's sound outputs can play them (the Timer signal alarm type in Settings ▸ Alarms).
+- Ping the start line from the timer: the start boat, the pin and the first mark, from our bow, by a distance and bearing from us or from another boat, or by latitude and longitude. The pings move the followed route's start gate; with no route followed, a Race start route is made once all three are set.
+- Boat settings have GPS to bow, so a ping from the bow is where the bow is.
+- The start gate waits for the gun: crossing the line in the prestart never moves the route on, and a boat over early has to go back and cross again.
+- The gate card shows a red P or a green S, the bias and the time to the line over a bar that turns greener the longer starboard is favoured. A new Next waypoint map card shows the bearing, distance and time to it.
+
+**Route following**
+- A mark counts as passed when the boat came close and is clearly sailing away again, so an imprecise GPS, a mark charted a little off or bearing away early no longer leaves the route stuck on a mark already rounded.
+- A line (start, gate, finish) only counts once the boat was clearly behind it, so GPS jitter at the line is never a crossing.
+- Laylines stay on when going from a followed route to a goto.
+- Moving or renaming a mark moves the routes through it too.
+- A routing from a route that begins with a start gate starts just behind the middle of the line.
+
+**Instruments**
+- Fields show their standard short name (DTW, BTW, TTG…) and the unit's symbol (nm), everywhere.
+- The built-in calculations take the standard names on every install; ones you changed stay yours.
+- The Instrument grid has pages, as tabs, each with its own instruments and grid size; edit them from the widget's header. Instruments now fill their cells exactly.
+
+**Boat log**
+- The processor's history is now the built-in boat log, free on every install and on the phone: set its rate, its fields, AIS and events in Settings ▸ Boat log; a new file each day or hour; kept so many days and at most so many MB. A day or a session saves as an AlphaPerf document.
+
+**Phone and tablet**
+- The sheet floats above the bottom of the screen, is easier to drag, and shows the open widget small when collapsed, or its widgets as labelled buttons.
+- The way back from a widget sits in the widget's own header.
+- A map that is not live has a Live button beside its settings, and its outline turns purple.
+- The local and UTC clocks are off the top bar on phones by default.
+- Connections start with the AlphaNav boat computer and show each connection's address.
+- Settings opens each section as its own page.
+- Route and waypoint exports open the share sheet; waypoints export to GPX.
+
+**Maps**
+- The map's attribution starts folded.
+- The own boat's past position (the ghost) is drawn at the boat's own size.
+- The map layer list moves layers with arrows.
+
+**Lists**
+- Route rows fold their actions on a narrow list like the waypoint rows.
+
 ## 1.4.6
 
 This release replaces 1.4.5, which had several Windows problems: please update every Windows machine. It also brings a new polar view.
