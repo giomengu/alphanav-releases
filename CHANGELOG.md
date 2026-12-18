@@ -5,6 +5,28 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.4.9
+
+**Race start**
+- The timer widget has a second view, **Line**: the start line with no map, wind up, the pin on the left and the start boat on the right, drawn like the map (the start gate, the route's marks, the laylines, your own boat). Beside it: time to burn, time to the line and how to get there, distance below the line, bias, time to each end, and the four turns.
+- A start engine on the processor works these out from your boat's turning (rate of turn, smallest radius, speed lost in a turn), acceleration and a start polar (white sails, chosen in the timer's settings ▸ Start model). The main numbers are also fields (`start.timeToBurn` …) for any widget, alarm or log.
+- The start ping buttons are in order pin, start boat, first mark; the start boat is always the starboard end.
+
+**Timer sound**
+- The timer's settings have a Sound section: the chime, its own volume, a test button, and whether this device sounds the signals at all.
+- A new signal option beeps every second over the last 10 seconds.
+- Every alarm type has its own volume (Settings ▸ Alarms).
+
+**Settings**
+- On a wide screen a section's cards are a list on the side with the open card beside it, like the settings on a Mac; on a narrow one the list opens each card. Every card has an icon in the section's colour.
+- Settings ▸ Boat is grouped (This boat, Boats and environments, Sharing, Data); exporting and importing an environment are one card.
+- Card descriptions in the settings list are at most two lines.
+
+**Logs and replay**
+- Connection recordings (`.jsonl`, `.jsonl.gz`) can be picked for upload and replay.
+- A replayed NMEA 2000 recording from another computer shows its values again (they were taken as days old).
+- The Log Viewer draws the log on the map as soon as one is picked, so the boat and the instruments move while it replays.
+
 ## 1.4.8
 
 **Routing**
