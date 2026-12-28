@@ -5,6 +5,40 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.5.0
+
+**Your account**
+- AlphaNav now asks you to log in, once on each device. Create a free account with your email in the app. Until then it shows the map only. After that it works without internet.
+- Your licence comes with your account: it is in Settings ▸ Account with its end date, and AlphaNav reminds you before it ends. A key you already entered is added to your account.
+- Updates now download with your account.
+
+**NMEA 2000 and B&G**
+- Send B&G's own values (target wind angle, target speed and more), which B&G displays use for laylines. New, and not yet tried on every display: please tell us how yours behaves.
+- Outputs can be written to a file, so you can check them without a network connected.
+- The sentence editor is simpler: a list of what is sent, the details beside it, and a + button to search everything available. File and rate settings have their own Export settings tab, and new outputs name themselves.
+
+**Your boat**
+- Every boat setting is in one place, Settings ▸ Boat: size, polar, sail chart, sails, engine, sensors and start. Fields can be switched off or left empty, and they all move with the boat file.
+- The sail chart belongs to the boat, like the polar, and is no longer chosen in Calculations.
+
+**Race start**
+- Expedition's acceleration, rate of turn, brake and polar tables can be read into the start model.
+- The start settings look and work like the other settings.
+
+**Files**
+- Import a file right beside the list you choose it from.
+- Polar lists show polars, not the files behind them.
+
+**Raspberry Pi**
+- The app opens at the Pi's address with no port number; the admin page stays on 3003. Both can be changed.
+- When the Pi has no network, a window on both pages lets you choose a Wi-Fi network.
+- The admin page on 3003 asks for the login too.
+
+**Fixes**
+- Expedition polars could not be used as the start polar on Linux and the Raspberry Pi.
+- Recordings of our own NMEA 2000 output play back at the right times.
+- Security fixes.
+
 ## 1.4.9
 
 **Race start**
