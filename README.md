@@ -29,11 +29,11 @@ not signed with a Microsoft certificate yet, so Windows asks for one extra confi
 Installing a new version over the old one keeps your settings, routes and charts: AlphaNav updates
 its database on the first start, after making a copy of it.
 
-## Licence and free trial
+## Account and licence
 
-AlphaNav runs for **30 days free** on each computer, no key needed: start the trial from the
-activation page. After that it needs a licence key — 1, 3, 6 or 12 months, or with no end date.
-A key is issued for one computer: [ask for one](https://github.com/giomengu/alphanav-releases/issues/new?template=licence_request.yml) with the **Machine ID** shown on the activation page.
+AlphaNav asks you to log in once on each computer. Create a free account with your email in the app; you need internet
+for this first step. After that it works without internet. Paid features come with a licence on your account, and you
+can try them all free for 7 days.
 
 The terms are in [LICENSE](LICENSE). AlphaNav is an aid to navigation, not a replacement for official
 charts, approved equipment or a proper lookout.
