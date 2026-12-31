@@ -5,6 +5,39 @@ Every public release of AlphaNav, newest first. Each version's installers are on
 
 <!-- releases: the publishing workflow adds each new version below this line -->
 
+## 1.5.1
+
+**Smart route and Smart goto**
+- Smart route finds the way round the land. Draw a start and a finish on the chart and press Smart route: it uses few legs, puts a gate in the straits and tells you which side to leave each mark.
+- Other ways round are drawn as whole routes, each with its name and length. Press a name to take that one; the shortest is always there.
+- Smart goto, under Goto, takes you to a point round the land instead of straight at it.
+- How far off the land and how many legs is up to you, in Settings ▸ Smart route. Both come with the routing licence. They know land and your blocking zones, not depths, traffic schemes or bridges: always check the route on the chart.
+
+**Routing**
+- Long passages use much less memory and finish faster, and no part of the passage is without land.
+- Straits and narrow passages are found before the routing starts and sailed in shorter steps. You can change this in Advanced ▸ Land and straits.
+- A routing can be stopped while it runs.
+
+**Courses and routes**
+- Lay a race course (windward–leeward, triangle, or the marks of your route) for as many laps as you need.
+- Hide a route from its popup on the chart.
+- Clearer icons for routes.
+
+**Boats and lists**
+- Settings ▸ Boat is simpler: add, copy, switch and edit boats in one place, and send or receive them under Sharing.
+- Lists update at once when something is added, renamed or deleted, on your other screens too.
+- Select several weather files and delete them together.
+
+**Connections and maps**
+- Connect to another AlphaNav on the boat to read its live data and AIS. It only reads. New: please tell us how it works on your boat.
+- Add an online map by its TileJSON address, and choose how its layers are drawn.
+
+**Also**
+- Export a meteogram as PDF.
+- A motion sensor that does not start now says why.
+- New guides: moving a boat to another computer, and reading and saving logs.
+- Fixed: asking again for a Squid forecast could fail.
+
 ## 1.5.0
 
 **Your account**
